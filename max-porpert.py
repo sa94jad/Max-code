@@ -100,14 +100,6 @@ def up_text(names):
 def low_text(names):
 	return names.lower()
 
-dic = {}
-
-def make_dic(name , value):
-	dic[name] = value
-
-def append_dic(name , value):
-	dic[name].append(value)
-
 class lenard:
 	@staticmethod
 	def print(name):
