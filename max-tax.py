@@ -81,8 +81,8 @@ def random_random():
 def random_decimal(value1 , value2):
 	return random.uniform(value1 , value2)
 
-def str_time():
-	return time.strftime()
+def str_time(value1):
+	return time.strftime(value1)
 
 def wait(value):
 	return time.sleep(value)
