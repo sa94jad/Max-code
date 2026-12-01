@@ -1,0 +1,100 @@
+import random
+import time
+try:
+ def println(words=""):
+  print(words)
+except:
+ print("EROR,SYNEX,EROR")
+variables = {}
+try:
+ def variable(name , value):
+  variables[name] = value
+  
+except:
+	print("EOR,SYNTEX,EROR")
+def run_variable(name):
+	return variables[name]
+try:
+ def inputen(system):
+  return input(system)
+except:
+ print("EROR-SYNTEX-EROR")
+try:
+ def inten(number):
+  return int(input(number))
+except:
+ print("EROR,SYNTEX,EROR")
+try:
+ def check(value1 , systemi , value2):
+  value1 = run_variable(value1)
+  if systemi == "==":
+   return value1 == value2
+  elif systemi == "!=":
+   return value1 != value2
+  elif systemi == ">=":
+   return value1 >= value2
+  elif systemi == "<":
+   return value1 < value2
+  else:
+   print("EROR.syntex-EROR")
+except:
+   print("EROR-SYNTEX-EROR")
+try:
+ def while_true(commands):
+  while True:
+   exec(commands)
+except:
+ print("EROR-SYNTEX-EROR")
+
+functions = {}
+
+#این دو تا ماله هم هستن
+def func(name , code):
+ functions[name] = code
+
+def run_func(name , value):
+ exec(functions[name] , globals() , {"name": value})
+#..........
+
+def printlen(word):
+	return print(len(word))
+
+lists = {}
+
+def make_list(name , value):
+	lists[name] = value
+def append_list(name , value):
+	lists[name].append(value)
+def get_list(name):
+	return lists[name]
+def remove_list(name , value):
+	lists[name].remove(value)
+def all_number(name):
+	println(get_list(name))
+
+def random_number(value1 , value2):
+	return random.randint(value1 , value2)
+
+def random_random():
+	return random.random()
+
+def random_decimal(value1 , value2):
+	return random.uniform(value1 , value2)
+
+def str_time():
+	return time.strftime()
+
+def wait(value):
+	return time.sleep(value)
+
+def tlocal():
+	return time.localtime()
+
+def gmt():
+	return time.gmtime()
+
+def up_text(names):
+	return names.upper()
+
+def low_text(names):
+	return names.lower()
